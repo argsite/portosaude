@@ -6422,12 +6422,12 @@ var data = [
 
 	{
         "id": "169",
-        "Rua": "CARDOSO PIMENTEL (CP)",
+        "Rua": "CARDOSO PIMENTEL (CP) - LADO ÍMPAR - 985 a 1499",
         "Bairro": "Residencial Bepim",
         "Medico": "GEISA",
         "Enfermeira": "Luana",
-        "Equipe": "ROSA",
-        "Micro": "LADO ÍMPAR - 985 a 1499",
+        "Equipe": "OURO",
+        "Micro": "2 - DESCOBERTA",
         "CEP": "18545-090",
         "Posto": "POPULAR"
     },
@@ -6907,12 +6907,12 @@ var data = [
     },
     {
         "id": "169",
-        "Rua": "CARDOSO PIMENTEL (CP)",
+        "Rua": "CARDOSO PIMENTEL (CP) - LADO ÍMPAR - 1531 a 1833",
         "Bairro": "Belo Alto",
         "Medico": "BRUNO",
         "Enfermeira": "Milene",
         "Equipe": "ROSA",
-        "Micro": "LADO ÍMPAR - 1531 a 1833",
+        "Micro": "",
         "CEP": "18545-130",
         "Posto": "POPULAR"
     },
