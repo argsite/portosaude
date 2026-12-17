@@ -6419,6 +6419,19 @@ var data = [
         "CEP": "18542-064",
         "Posto": "POPULAR"
     },
+
+	{
+        "id": "169",
+        "Rua": "CARDOSO PIMENTEL (CP)",
+        "Bairro": "Residencial Bepim",
+        "Medico": "GEISA",
+        "Enfermeira": "Luana",
+        "Equipe": "ROSA",
+        "Micro": "LADO ÍMPAR - 985 a 1499",
+        "CEP": "18545-090",
+        "Posto": "POPULAR"
+    },
+	
     {
         "id": "123",
         "Rua": "CERQUILHO",
@@ -6899,10 +6912,11 @@ var data = [
         "Medico": "BRUNO",
         "Enfermeira": "Milene",
         "Equipe": "ROSA",
-        "Micro": "",
+        "Micro": "LADO ÍMPAR - 1531 a 1833",
         "CEP": "18545-130",
         "Posto": "POPULAR"
     },
+	
     {
         "id": "170",
         "Rua": "PEDRO MOREAU (PM)",
