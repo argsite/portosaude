@@ -6422,7 +6422,7 @@ var data = [
 
 	{
         "id": "169",
-        "Rua": "CARDOSO PIMENTEL (CP) - LADO ÍMPAR - 985 a 1499",
+        "Rua": "CARDOSO PIMENTEL (CP) - 985 a 1499",
         "Bairro": "Residencial Bepim",
         "Medico": "GEISA",
         "Enfermeira": "Luana",
@@ -6907,7 +6907,7 @@ var data = [
     },
     {
         "id": "169",
-        "Rua": "CARDOSO PIMENTEL (CP) - LADO ÍMPAR - 1531 a 1833",
+        "Rua": "CARDOSO PIMENTEL (CP) - 1531 a 1833",
         "Bairro": "Belo Alto",
         "Medico": "BRUNO",
         "Enfermeira": "Milene",
